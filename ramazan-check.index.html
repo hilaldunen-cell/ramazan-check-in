@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ramazan Öncesi Manevi Check-in</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #fdf6e3; }
+    h2 { color: #8b0000; }
+    p { margin: 10px 0; }"
+    select, textarea { width: 100%; padding: 5px; margin-bottom: 15px; }
+    button { padding: 10px 15px; background: #8b0000; color: white; border: none; cursor: pointer; }
+    button:hover { background: #a52a2a; }
+    #sonuc { margin-top: 20px; padding: 15px; background: #fff3e0; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<h1>Ramazan Öncesi Manevi Check-in</h1>
+
+<!-- Sorular buraya gelecek -->
+<h2>Kur’an ile İlişkin</h2>
+
+<p>1. Kur’an-ı Kerim’i ne sıklıkla okuyorsun?</p>
+<select id="kuran1">
+  <option value="">Seçiniz</option>
+  <option value="hergun">Her gün</option>
+  <option value="haftaBirkaç">Haftada birkaç kez</option>
+  <option value="hafta1">Haftada 1</option>
+  <option value="ayBirkaç">Ayda birkaç kez</option>
+  <option value="nadiren">Nadiren / hiç</option>
+</select>
+
+<p><button onclick="geriBildirim1()">Geri Bildirimi Gör</button></p>
+<div id="sonuc1"></div>
+
+
+
+<p>2. Kur’an okurken seni en çok zorlayan şey nedir? </p>
+<select id="kuran2">
+  <option value="">Seçiniz</option>
+  <option value="arapcayianlamamak">Arapçayı anlamamak  </option>
+  <option value="anlaminibilmedigimicinodaklanamamak"> Anlamını bilmediğim için odaklanamamak  </option>
+  <option value="surekliliksaglayamamak"> Süreklilik sağlayamamak </option>
+  <option value="zamanayiramamak">Zaman ayıramamak  </option>
+  <option value="duygusalbagkuramamak">Duygusal bağ kuramamak  </option>
+</select>
+
+<p><button onclick="geriBildirim2()">Geri Bildirimi Gör</button></p>
+<div id="sonuc2"></div>
+
+
+
+<p>3.Kur’an okurken ne kadar zaman ayırıyorsun? </p>
+<select id="kuran3">
+  <option value="">Seçiniz</option>"
+  <option value="besondk">5–10 dk   </option>
+  <option value="onbesotuzdk"> 15-30 dk  </option>"
+  <option value="otuzaltmisdk"> 30-60 dk </option>
+  <option value="1saattenfazla"> 1 saatten fazla  </option>
+</select>
+
+<p><button onclick="geriBildirim3()">Geri Bildirimi Gör</button></p>
+<div id="sonuc3"></div>
+
+
+
+<p>  4. Kur’an’ı okurken amacın genellikle nedir?</p>
+<select id="kuran4">
+  <option value="">Seçiniz</option>
+  <option value="anlaminiogrenmek"> Anlamını öğrenmek  </option>
+  <option value="duatefekkur"> Dua ve tefekkür  </option>
+  <option value="ezberpratik"> Ezber / pratik   </option>
+  <option value="sadecealiskanlik"> Sadece alışkanlık  </option>
+  <option value="kalbekulagaziyafet"> Hem kalbime hem kulağıma ziyafet </option>
+</select>
+
+<p><button onclick="geriBildirim4()">Geri Bildirimi Gör</button></p>
+<div id="sonuc4"></div>
+
+
+
+<p>  5. Kur’an ile bağını geliştirmek için en çok hangi yöntemi kullanıyorsun? </p>
+<select id="kuran5">
+  <option value="">Seçiniz</option>
+  <option value="gunlukokuma"> Günlük okuma </option>
+  <option value="tefsirmealokuma"> Tefsir veya meal okuma   </option>
+  <option value="ezberlemekisasureler"> Ezberleme / kısa sureler    </option>
+  <option value="diskaynakderspodcast"> Dış kaynak / ders / podcast  </option>
+  <option value="henuzyontemyok"> Henüz bir yöntemim yok   </option>
+</select>
+
+<p><button onclick="geriBildirim5()">Geri Bildirimi Gör</button></p>
+<div id="sonuc5"></div>
+
+
+
+<h2>İslami Okuma & Araştırmalar</h2>
+<p>  6. Siyer veya İslami içerik ile ne sıklıkla ilgileniyorsun? </p>
+<select id="islamiarastirma6">
+  <option value="">Seçiniz</option>
+  <option value="hergun"> Her gün  </option>
+  <option value="hafta1kackez"> Haftada birkaç kez  </option>
+  <option value="hafta1ay1"> Haftada bir/ ayda birkaç kez   </option>
+  <option value="nadirenhic"> Nadiren/hiç </option>
+</select>
+
+<p><button onclick="geriBildirim6()">Geri Bildirimi Gör</button></p>
+<div id="sonuc6"></div>
+
+
+<h2>İslami Okuma & Araştırmalar</h2>
+<p> 7. Bu çalışmalara ortalama olarak ne kadar süre ayırıyorsun? </p>
+<select id="islamiarastirma7">
+ <option value="">Seçiniz</option>"
+  <option value="besondk">5–10 dk   </option>
+  <option value="onbesotuzdk"> 15-30 dk  </option>"
+  <option value="otuzaltmisdk"> 30-60 dk </option>
+  <option value="1saattenfazla"> 1 saatten fazla  </option>
+</select>
+
+<p><button onclick="geriBildirim7()">Geri Bildirimi Gör</button></p>
+<div id="sonuc7"></div>
+
+
+<h2>İslami Okuma & Araştırmalar</h2>
+<p> 8. Dua ve zikirleri günlük hayatına ne kadar dahil ediyorsun? </p>
+<select id="islamiarastirma8">
+ <option value="">Seçiniz</option>"
+  <option value="herzaman"> Her zaman  </option>
+  <option value="cogunlukla">Çoğunlukla  </option>"
+  <option value="bazen"> Bazen  </option>
+  <option value="nadirenhic"> Nadiren/hiç </option>
+</select>
+
+<p><button onclick="geriBildirim8()">Geri Bildirimi Gör</button></p>
+<div id="sonuc8"></div>
+
+
+
+<h2>İslami Okuma & Araştırmalar</h2>
+<p>9. Sûre veya dua ezberi yapma sıklığın </p>
+<select id="islamiarastirma9">
+ <option value="">Seçiniz</option>"
+  <option value="duzenli"> Düzenli </option>
+  <option value="cogunlukla">Çoğunlukla  </option>"
+  <option value="bazen"> Bazen  </option>
+  <option value="nadirenhic"> Nadiren/hiç </option>
+</select>
+
+<p><button onclick="geriBildirim9()">Geri Bildirimi Gör</button></p>
+<div id="sonuc9"></div>
+
+
+<p>10. Dini araştırmalar yaparken seni en çok zorlayan şey nedir? </p>
+<textarea 
+id="islamiarastirma10" 
+
+rows=6 
+
+placeholder="Zorlandığın noktayı samimiyetle yazabilirsin"></textarea>
+
+<p><button onclick="geriBildirim10()">Geri Bildirimi Gör</button></p>
+<div id="sonuc10"></div>
+
+
+
+
+<h2>Siyer-i Nebi </h2>
+<p>11. Peygamber efendimimizin hayatını(sav) ne sıklıkla inceliyorsun?</p>
+<select id="siyer11">
+ <option value="">Seçiniz</option>"
+  <option value="hergun"> Her gün </option>
+  <option value="haftadabirkac"> Haftada birkaç kez  </option>"
+  <option value="haftada1aydabirkac"> Haftada 1/ Ayda birkaç kez  </option>
+  <option value="nadirenhic"> Nadiren/hiç </option>
+</select>
+
+<p><button onclick="geriBildirim11()">Geri Bildirimi Gör</button></p>
+<div id="sonuc11"></div>
+
+
+<h2>Siyer-i Nebi </h2>
+<p>12. Hz. Peygamber’in ahlak ve davranışlarını günlük hayatına ne kadar yansıtıyorsun?</p>
+<select id="siyer12">
+ <option value="">Seçiniz</option>"
+  <option value="cokguclu"> Çok güçlü bir şekilde </option>
+  <option value="kismen"> Kısmen  </option>"
+  <option value="az"> Az  </option>
+  <option value="neredeysehic"> Neredeyse hiç </option>
+</select>
+
+<p><button onclick="geriBildirim12()">Geri Bildirimi Gör</button></p>
+<div id="sonuc12"></div>
+
+
+<h2>Siyer-i Nebi </h2>
+<p>13. Hadis veya Peygamberimizin sözlerini ne sıklıkla okuyor / araştırıyorsun?</p>
+<select id="siyer13">
+ <option value="">Seçiniz</option>"
+  <option value="hergun"> Her gün  </option>
+  <option value="haftadabirkac"> Haftada birkaç kez </option>"
+  <option value="haftada1aydabirkac"> Haftada 1 / Ayda birkaç kez </option>
+  <option value="nadirenhic"> Nadiren/hiç </option>
+</select>
+
+<p><button onclick="geriBildirim13()">Geri Bildirimi Gör</button></p>
+<div id="sonuc13"></div>
+
+
+
+<p>14. Peygamber efendimizin (sav) hayatından öğrendiğin en önemli ders nedir?  </p>
+<textarea 
+id="siyer14" 
+
+rows=6 
+
+placeholder="Zorlandığın noktayı samimiyetle yazabilirsin"></textarea>
+
+<p><button onclick="geriBildirim14()">Geri Bildirimi Gör</button></p>
+<div id="sonuc14"></div>
+
+
+<p>15.Ramazan öncesi Peygamber efendimizi (sav) örnek alarak geliştirmek istediğin en önemli yönün nedir </p>
+<textarea 
+id="siyer15" 
+
+rows=6 
+
+placeholder="Zorlandığın noktayı samimiyetle yazabilirsin"></textarea>
+
+<p><button onclick="geriBildirim15()">Geri Bildirimi Gör</button></p>
+<div id="sonuc15"></div>
+
+
+
+
+
+
+
+
+
+<script>
+function geriBildirim1() {
+  let metin = "";
+let kuran = document.getElementById("kuran1").value;
+
+if (kuran === "hergun") {
+  metin += "Kur’an ile bağın canlı ve güçlü. Her bir ayet sana hem huzur hem rehberlik sunuyor. Üç aylar, Ramazana kadar, bu bağı derinleştirip kalbini daha da aydınlatman için bir davet. Okuduğun her ayeti anlamla ve kalbine işleyerek ilerle.\n\n";
+} else if (kuran === "haftaBirkaç") {
+  metin += "Kur’an senin hayatında var, ama belki daha düzenli bir ritim arıyor. üç aylar, kalbini yumuşak ama sürekli bir şekilde Kur’an’a yaklaştırmak için bir fırsat. Efendimizin de önerdiği gibi ibadetin istikrarlı olanı her daim daha makbuldur.\n\n";
+} else if (kuran === "hafta1" || kuran === "ayBirkaç") {
+  metin += "Kur’an’a temasın zaman zaman gerçekleşiyor. Bu bir eksiklik değil, farkındalığın başlangıcı.Kalpte maya olmasa,eksiklik hissi insanı yoklamaz. Üç aylar seni, kalbini yavaşça ve nazikçe Kur’an’a açmaya davet ediyor.Uçuşa geçiyoruzzzz.\n\n";
+} else if (kuran === "nadiren") {
+  metin += "Kur’an’a temasın zaman zaman gerçekleşiyor. Bu bir eksiklik değil, farkındalığın başlangıcı.Kalpte maya olmasa,eksiklik hissi insanı yoklamaz. Üç aylar seni, kalbini yavaşça ve nazikçe Kur’an’a açmaya davet ediyor.Uçuşa geçiyoruzzzz. Ya Allah Bismillahh  .\n\n";
+}
+
+
+
+  document.getElementById("sonuc1").innerText = metin;
+}
+</script>
+
+
+
+
+
+<script>
+function geriBildirim2() {
+  let metin = "";
+  let kuran = document.getElementById("kuran2").value;
+
+  if (kuran === "arapcayianlamamak") {
+    metin = "Anlamını bilerek okumak okuma deneyimimizi bambaşka bir noktaya taşıyor. Fakat Kur’an sadece akla değil, aynı zamanda kalbe ve kulağa da hitap edecek şekilde gönderildi. Hem Arapçası yani orijinal hali doğrudan Allah'ın kelamı. Sesli okumalar yapmak, Kur’an’daki ritmi ve ahengi yakalamak anlamını bilmeksizin okuma fikrini sönümleyecektir.\n\n";
+  } else if (kuran === "anlaminibilmedigimicinodaklanamamak") {
+    metin = "Anlamını bilerek okumak okuma deneyimimizi bambaşka bir noktaya taşıyor. Fakat Kur’an sadece akla değil, aynı zamanda kalbe ve kulağa da hitap edecek şekilde gönderildi. Hem Arapçası yani orijinal hali doğrudan Allah'ın kelamı. Sesli okumalar yapmak, Kur’an’daki ritmi ve ahengi yakalamak anlamını bilmeksizin okuma fikrini sönümleyecektir.\n\n";
+  } else if (kuran === "surekliliksaglayamamak") {
+    metin = "Kur’an-ı Kerim, okudukça akıcılık kazanır ve her gün kısa da olsa vakit ayırdığında (5 dk veya bir sayfa gibi), bir sonraki gün okunmadığında eksikliğini hissettirir. Bu üç aylar, Ramazan’a girmeden alışkanlık kazanmak için harika bir süreç. Efendimizin dediği gibi, ibadetin devamlı olanı makbuldur.\n\n";
+  } else if (kuran === "zamanayiramamak") {
+    metin = "Her gün kısa ama istikrarlı bir alışkanlık zinciri hem güne bereket getirir hem de bizi Kur’an’a yaklaştırır. Gün içinde yaptığımız cüzi miktarda okuma, Ramazan’a kadarki süreçte gözle görülür bir artış sağlar.\n\n";
+  } else if (kuran === "duygusalbagkuramamak") {
+    metin = "Kur’an sadece akla değil, aynı zamanda kalbe ve kulağa da hitap edecek şekilde gönderildi. Hem Arapçası yani orijinal hali doğrudan Allah'ın kelamı. Sesli okumalar yapmak veya tecvitle okumaya çalışmak aradaki duygusal bağı güçlendirecektir.\n\n";
+  } else if (kuran === "zorlanmiyorum") {
+    metin = "Bu bağ çok kıymetli. Üç aylar, bu bağı derinleştirmen ve kalbini daha da ısıtman için bir davettir.\n\n";
+  } else {
+    metin = "Lütfen bir seçenek seçiniz.";
+  }
+
+  document.getElementById("sonuc2").innerText = metin;
+}
+</script>
+
+
+
+
+<script>
+function geriBildirim3() {
+  let metin = "";
+let kuran = document.getElementById("kuran3").value;
+
+if (kuran === "besondk") {
+  metin += "Kısa ama sürekli adımlar bile kalbini besler. Uc aylarda bu süreyi arttırmaya calismak, Ramazana eriştiğimiz günlerde büyük fark yaratır. \n\n";
+} else if (kuran === "onbesotuzdk") {
+  metin += "Bu sure zinciri kirmadan devam etmek icin ideal. Ramazana kadar, bu sureyi arttırmaya calismak kuranla aramızdaki bağı arttırır ve hissettiğimiz maneviyati arttırır.\n\n";
+} else if (kuran === "otuzaltmisdk") {
+  metin += "Verimli geçirildiği takdirde pekcok olumlu tesir bırakacak bir sure. Ramazana kadar bu ritmi koruyarak devammmm.\n\n";
+} else if (kuran === "1saattenfazla") {
+  metin += "Kuranin ahengini hissetmek icin, ağır ağır okuyarak ve ne anlatildigini hissederek okumak icin ideal. Ramazana kadar bozmadan devammmmm .\n\n";
+} 
+
+
+  document.getElementById("sonuc3").innerText = metin;
+}
+</script>
+
+
+
+<script>
+function geriBildirim4() {
+  let metin = "";
+let kuran = document.getElementById("kuran4").value;
+
+if (kuran === "anlaminiogrenmek") {
+  metin += "Arapçasi uzerinden anlam arayisi icin okumak muazzam. Allah arapcanizi ilerletsin ve ilminizi arttirsin. \n\n";
+} else if (kuran === "duatefekkur") {
+  metin += "Kuran, kıssalar uzerinden dua algimizi da değiştiriyor. Pek çok kez, farklı kısımlarda peygamberlerin dillerinden dualar dikkatimizi çekiyor. Bu niyetle kuran okumak, çok halis ve samimi bir sebep. Ve en guzel dua kaynağı.\n\n";
+} else if (kuran === "ezberpratik") {
+  metin += "Hafizlik yolunda sıklıkla okuma pratiği yapmak çok degerli. Hafizlik icin olmasa bile Okuya okuya bazı kisimlari ezberlemek, namazlarımızdaki sure çeşitliliğini de olumlu bir katki saglar.\n\n";
+} else if (kuran === "sadecealiskanlik") {
+  metin += "Bu uc aylar, kuran okuma deneyimini bir üst kademeye taşımak icin çok güzel bir fırsat. Sadece süregelen bir aliskanliktan, kapagini her actigimizda bir yolculuğa cikacakmis gibi okumaya baslamak, okurken aldigimiz lezzeti arttirir.\n\n";
+} else if (kuran === "kalbekulagaziyafet") {
+  metin += "Kuranin ahengini hissetmek icin, ağır ağır okuyarak ve ne anlatildigini hissederek okumak icin ideal. Ramazana kadar bozmadan devammmmm .\n\n";
+} 
+
+
+  document.getElementById("sonuc4").innerText = metin;
+}
+</script>
+
+
+<script>
+function geriBildirim5() {
+  let metin = "";
+let kuran = document.getElementById("kuran5").value;
+
+if (kuran === "gunlukokuma") {
+  metin += "Ritim çok değerli. Ramazan boyunca kalbini bu programa bırak, her ayet bir nur gibi parlar. \n\n";
+} else if (kuran === "tefsirmealokuma") {
+  metin += "Anlamı kalbine taşımak çok kıymetli. Ramazan, her kelimeyi düşünerek ve hissederek okuman için seni destekler.\n\n";
+} else if (kuran === "ezberlemekisasureler") {
+  metin += "Ezber bir yolculuk. Ramazan, bu yolculuğu sabır ve sevgi ile ilerletmen için davet ediyor.\n\n";
+} else if (kuran === "diskaynakderspodcast") {
+  metin += "Bilgi ile kalp birleştiğinde değer kazanır. Ramazan, öğrendiklerini hayatına taşımak için ideal zaman.\n\n";
+} else if (kuran === "henuzyontemyok") {
+  metin += "Başlamak için mükemmel bir zaman şimdi. Ramazan, küçük adımlar ile büyük fark yaratabileceğin bir davet.\n\n";
+} 
+
+
+  document.getElementById("sonuc5").innerText = metin;
+}
+</script>
+
+
+
+
+
+<script>
+function geriBildirim6() {
+  let metin = "";
+let siyer = document.getElementById("islamiarastirma6").value;
+
+if (siyer=== "hergun") {
+  metin += "Bilgiye olan açlığın kalbini aydınlatıyor. Ramazan, bu merakı derinleştirip kalbini manevi olarak beslemen için seni çağırıyor. \n\n";
+} else if (siyer=== "hafta1kackez") {
+  metin += "İlgi var ama düzen arıyor. Ramazan, bu isteği nazikçe düzenli bir ritme dönüştürmek için fırsat sunuyor.\n\n";
+} else if (siyer=== "hafta1ay1") {
+  metin += "İlgin zaman zaman. Ramazan, bilgiyi kalbe işleme ve hayatına dokundurma şansı verir. Küçük adımlar bile değerli.\n\n";
+} else if (siyer=== "nadirenhic") {
+  metin += "Şu an sessizlik olabilir ama bu bir başlangıç çağrısıdır. Ramazan, küçük bir adımla büyük fark yaratabileceğin bir zaman.\n\n";
+}
+metin = "Lütfen bir seçenek seçiniz.";
+  }
+
+
+  document.getElementById("sonuc6").innerText = metin;
+}
+</script>
+
+
+
+
+<script>
+function geriBildirim7() {
+  let metin = "";
+let siyer = document.getElementById("islamiarastirma7").value;
+
+if (siyer=== "besondk") {
+  metin += "Surekli olduğu takdirde, saglam aliskanliklar icin güzel bir vakit.Belki de bu üç aylar bu süreyi arttırmamız icin bize verilmiş bir fırsattır. \n\n";
+} else if (siyer=== "onbesotuzdk") {
+  metin += "BSurekli olduğu takdirde, saglam aliskanliklar icin güzel bir vakit.Belki de bu üç aylar bu süreyi arttırmamız icin bize verilmiş bir fırsattır. \n\n";
+} else if (siyer=== "otuzaltmisdk") {
+  metin += "Kalbin araştırma ile dolu. Ramazan bunu anlayış ve tefekkürle beslemek için mükemmel bir zaman\n\n";
+} else if (siyer=== "1saattenfazla") {
+  metin += "Bu bağlılık çok değerli. Ramazan boyunca her dakikayı kalbine dokunacak şekilde kullan.\n\n";
+}else if (siyer=== "ayiramiyorum")  {
+  metin += "Zaman kısıtlı olabilir ama bu üç aylar, kalbini anlamlı bir yolculuğa davet ediyor. \n\n";
+}
+
+
+  document.getElementById("sonuc7").innerText = metin;
+}
+</script>
+
+
+
+<script>
+function geriBildirim8() {
+  let metin = "";
+let siyer = document.getElementById("islamiarastirma8").value;
+
+if (siyer=== "herzaman") {
+  metin += "Kalbin dua ile dolu. Ramazan bu bağı güçlendirmek ve kalbini huzurla sarmak için bir fırsat. \n\n";
+} else if (siyer=== "cogunlukla") {
+  metin += "Çok güzel bir bağ var. Ramazan, eksik kalan kısımları nazikçe tamamlamak için ideal.\n\n";
+} else if (siyer=== "bazen") {
+  metin += "Kalbin zaman zaman dua ile buluşuyor. Ramazan bunu daha sürekli ve anlamlı bir hâle getirmek için davet ediyor.\n\n";
+} else if (siyer=== "nadirenhic") {
+  metin += "Küçük bir adım bile başlangıçtır. Ramazan, kalbini sessizce dua ile buluşturmak için fırsat verir.\n\n";
+}
+
+
+  document.getElementById("sonuc8").innerText = metin;
+}
+</script>
+
+
+<script>
+function geriBildirim9() {
+  let metin = "";
+let siyer = document.getElementById("islamiarastirma9").value;
+
+if (siyer=== "duzenli") {
+  metin += "Ezberle bağın güçlü. Ramazan, öğrendiklerini hissetmeye ve yaşama taşıman için davet ediyor. \n\n";
+} else if (siyer=== "cogunlukla") {
+  metin += "Ezberle bağın güçlü. Ramazan, öğrendiklerini hissetmeye ve yaşama taşıman için davet ediyor.\n\n";
+} else if (siyer=== "bazen") {
+  metin += "Niyetin var ama süreklilik eksik. Ramazan, küçük ama sürekli adımlar için harika bir fırsat. \n\n";
+} else if (siyer=== "nadirenhic") {
+  metin += "Allah'ıin kelamını doğrudan orijinal haliyle ezberde tutmak kalbe özellikle sesli okunduğu zamanlarda kalbe ferahlık verir.Rabbimize, yine onun kelamıyla seslenme hissi hele bambaşka bir şey. Ayrıca ezber, namaz anındaki sure çeşitliliğini de arttırır.Bu üç aylar dua ve sure ezberi pratiğini arttırmamız için çok güzel bir zaman. \n\n";
+}
+
+
+  document.getElementById("sonuc9").innerText = metin;
+}
+</script>
+
+
+
+<script>
+
+function geriBildirim10() {
+  let cevap = document.getElementById("islamiarastirma10").value;
+  let metin = "";
+
+  if (cevap.trim() !== "") {
+    metin += "Dini araştırmalarda zorlandığını fark etmen bile başlı başına bir bilinçtir.Uc ayların ve de özellikle ramazanın en cok, uzerimize yapismis olan -ben yapamam,nereden baslasam bilmiyorum,benden coktan gecti- vesaire gibi ifadelerden bizi siyirip saki yeni bir sayfa acar gibi ferah bir başlangıca sevk etmesini seviyorum. Gel bu uc ayları, zorluk ne olursa olsun gecen yıldan biraz daha güzel kilmaya, bir seyleri daha öğrenmeye meylettiğimiz ve bu ugurda cabaladigimiz bir beyaz sayfalar demetine dönüştürelim. Ramazana erisen bu vakitler, bu zorluğu Allah’a açmak ve küçük ama sahici adımlarla yeniden niyet etmek için bir davettir. Hem kim Allah'a dayanıp güvenirse şüphesiz O, kuluna yeter. \n\n";
+  } else {
+    metin += "Dini araştırmalar bazen içimizde tarif edemediğimiz bir ağırlık oluşturabilir. Bu soruya cevap vermek, o ağırlığı fark etmek ve Rabbine arz etmek için güzel bir başlangıç olabilir.\n\n";
+  }
+
+  document.getElementById("sonuc10").innerText = metin;
+}
+
+</script>
+
+
+
+
+<script>
+function geriBildirim11() {
+  let metin = "";
+let siyer = document.getElementById("siyer11").value;
+
+if (siyer=== "hergun") {
+  metin += "Peygamberimizin hayatına olan ilgin kalbini aydınlatıyor. Ramazan, öğrendiklerini yaşama taşımak ve kalbini daha da derinleştirmek için seni davet ediyor.\n\n";
+} else if (siyer=== "haftadabirkac") {
+  metin += "İlgin güzel, ama düzen biraz eksik. İçerisinde oldugumuz vakitler, kalbini nazikçe örneklerle besleyip davranışlarını güçlendirme vakitleri. \n\n";
+} else if (siyer=== "haftada1aydabirkac") {
+  metin += "Hayatını inceleme isteğin var ama belki zamanın sınırlı. Ramazan, küçük adımlarla örnekleri kalbine işlemek için mükemmel bir fırsat. \n\n";
+} else if (siyer=== "nadirenhic") {
+  metin += "Şu an sessizlik olabilir ama bu bir davettir. Ramazan, Peygamberimizin hayatından ilham alıp kalbini yavaşça açmak için bir fırsat sunuyor.Ya Allah Bismillahh.\n\n";
+}
+
+
+
+  document.getElementById("sonuc11").innerText = metin;
+}
+</script>
+
+
+
+<script>
+function geriBildirim12() {
+  let metin = "";
+let siyer = document.getElementById("siyer12").value;
+
+if (siyer=== "cokguclu") {
+  metin += "Harika! Peygamberimizin ahlakı kalbine işlemiş. Ramazan, bunu daha derin tefekkürle pekiştirmek için seni davet ediyor.\n\n";
+} else if (siyer=== "kismen") {
+  metin += "Güzel bir başlangıç var. Ramazan, eksik yönleri nazikçe güçlendirmek ve küçük adımlarla uygulamayı arttırmak için fırsat sunuyor. \n\n";
+} else if (siyer=== "az") {
+  metin +="Kalbin bazı yönlerden etkilenmiş. Ramazan, davranışlarını ve niyetlerini kalbinden yaşatmak için seni yavaşça destekliyor.\n\n";
+} else if (siyer=== "neredeysehic") {
+  metin += "Şu an belki uzak gibi görünüyor ama Ramazan, kalbine örnekleri yavaş ve nazikçe işlemek için davet ediyor.\n\n";
+}
+
+
+
+  document.getElementById("sonuc12").innerText = metin;
+}
+</script>
+
+
+
+<script>
+function geriBildirim13() {
+  let metin = "";
+let siyer = document.getElementById("siyer13").value;
+
+if (siyer=== "hergun") {
+  metin += "Sözleri kalbine işliyor. Ramazan, öğrendiklerini yaşamına taşımak ve kalbini daha da aydınlatmak için mükemmel bir zaman.\n\n";
+} else if (siyer=== "haftadabirkac") {
+  metin += "Çok güzel bir ritim var, ama biraz daha derinleşebilir. Ramazan, kalbini sözlerle besle ve yaşamla buluştur. \n\n";
+} else if (siyer=== "haftada1aydabirkac") {
+  metin +="Kalbin bazı yönlerden etkilenmiş. Ramazan, davranışlarını ve niyetlerini kalbinden yaşatmak için seni yavaşça destekliyor.\n\n";
+} else if (siyer=== "nadirenhic") {
+  metin += "Şu an belki uzak gibi görünüyor ama Ramazan, kalbine örnekleri yavaş ve nazikçe işlemek için davet ediyor.\n\n";
+}
+
+
+
+  document.getElementById("sonuc13").innerText = metin;
+}
+</script>
+
+
+
+
+<script>
+function geriBildirim14() {
+  let cevap = document.getElementById("siyer14").value;
+  let metin = "";
+
+  if (cevap.trim() !== "") {
+    metin = "Bizlere gönderilmiş tek bir şahsiyet var fakat hepimizin kendinden bir parca bulduğu özelliği bambaşka. Aslında bu bile peygamber efendimiz (sav) mucizelerinden biri sanki.Hem hepimize hitap edebilecek kadar farklı yonu barindiriyor hem de tipki bizler gibi aslında sadece bir 'insan'. Bu uc aylarda ondan öğrendiğimiz bu ders uzerine gidip, bu öğrenimi daha katmanlı bir hale getirebiliriz. Çünkü Allah, bu sekilde bir ders cikarmayi ya da ondaki bu özelliği fark etmemizi nasip ettiyse, biz biliriz ki bu tesadüf sonucu degil, bilincli bir iradenin sonucudur. ";
+  } else {
+    metin = "Peygamberimizin hayatı, üzerinde durdukça kalbe açılan derin dersler barındırır. Bir cümle bile olsa, seni etkileyen yönü düşünerek yazman bu yolculuğu daha anlamlı kılmakla birlikte farkında olmadigimiz bir seyi fark etmeyi saglayabilir.";
+  }
+
+  document.getElementById("sonuc14").innerText = metin;
+}
+</script>
+
+
+
+<script>
+function geriBildirim15() {
+  let cevap = document.getElementById("siyer15").value;
+  let metin = "";
+
+  if (cevap.trim() !== "") {
+    metin = "Rabbimiz katında bir seye niyet etmek, ve bu ugurda ugrasip cabalamak, o eylemi yapmış gibi isler ahiret terazisinde. Hiçbir seyin tesadüf olmadıgı, her seyin ince ince işlendiği bu dünyada belki de bu grup, sende tohumu zaten var olan ve yetiştirip filizlendirebileceğin bir özelliğin uzerine giderek onu karakterinin bir parçası haline getirmen icin vesileydi. Boyle düşününce aslında Rabbimizin katındaki yerimiz ne kadar da çok yer kaplıyor degil mi? O halde bu bir işarettir deyip, nefsimizle de savaşarak kendimize efendimizden güzel bir özellik katmayalım mi yahu :)) ";
+  } else {
+    metin = "Ramazan öncesi niyet etmek, yolun yarısını kat etmektir. Seni dönüştürmesini istediğin yönü düşünmek ve yazmak, bu ayı daha bilinçli yaşaman için güzel bir başlangıç olabilir.";
+  }
+
+  document.getElementById("sonuc15").innerText = metin;
+}
+</script>
+
+
+
+
+
+</body>
+</html>
+
+
+
